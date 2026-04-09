@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code settings
+.vscode/
+!.vscode/settings.json
+
+# Model files (Often ignored due to size, but we can keep best_model.pkl if it's small)
+# models/*.pkl
+# We will NOT ignore best_model.pkl so it can be deployed on Streamlit Cloud
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Streamlit specific
+.streamlit/
